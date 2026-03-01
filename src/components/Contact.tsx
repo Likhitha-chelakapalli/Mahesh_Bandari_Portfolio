@@ -2,6 +2,17 @@ import { motion } from "framer-motion";
 import { Mail, Phone, Linkedin, Send } from "lucide-react";
 
 export function Contact() {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const formData = new FormData(e.currentTarget);
+    const name = formData.get("name") as string;
+    const email = formData.get("email") as string;
+    const message = formData.get("message") as string;
+    
+    const mailtoLink = `mailto:maheshbandari634@gmail.com?subject=Portfolio Contact from ${name}&body=Name: ${name}%0D%0AEmail: ${email}%0D%0AMessage: ${message}`;
+    window.location.href = mailtoLink;
+  };
+
   return (
     <section className="section contact" id="contact">
       <div className="container">
@@ -72,13 +83,14 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="contact-form"
-            onSubmit={(e) => e.preventDefault()}
+            onSubmit={handleSubmit}
           >
             <div className="form-group">
               <label htmlFor="name">Full Name</label>
               <input
                 type="text"
                 id="name"
+                name="name"
                 placeholder="Enter your full name"
                 required
               />
@@ -88,6 +100,7 @@ export function Contact() {
               <input
                 type="email"
                 id="email"
+                name="email"
                 placeholder="Enter your email address"
                 required
               />
@@ -96,6 +109,7 @@ export function Contact() {
               <label htmlFor="message">Message</label>
               <textarea
                 id="message"
+                name="message"
                 rows={5}
                 placeholder="How can I help you? (e.g., Blog writing, SEO optimization, etc.)"
                 required

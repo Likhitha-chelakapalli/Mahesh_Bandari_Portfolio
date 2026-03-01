@@ -22,13 +22,13 @@ export function About() {
             <p className="about-description">
               BA Arts graduate with a background in Journalism, bringing strong
               communication, writing, research, and analytical skills. Capable
-              of creating clear, well-structured content while also
+              of creating clear, well structured content while also
               understanding business needs and client requirements.
             </p>
             <p className="about-description">
-              Detail-oriented, adaptable, and quick to learn, with the ability
+              Detail oriented, adaptable, and quick to learn, with the ability
               to collaborate effectively across teams. Eager to contribute to
-              organizational growth by applying creativity, problem-solving
+              organizational growth by applying creativity, problem solving
               abilities, and a strong work ethic in a professional environment.
             </p>
             <div className="about-strengths">
@@ -38,7 +38,7 @@ export function About() {
               </div>
               <div className="strength-card">
                 <h3>Research</h3>
-                <p>In-depth analysis and fact-checking for accurate content.</p>
+                <p>In depth analysis and fact checking for accurate content.</p>
               </div>
               <div className="strength-card">
                 <h3>SEO Optimization</h3>

@@ -24,7 +24,7 @@ const skillCategories = [
     icon: <Users className="skill-icon" />,
     skills: [
       "Teamwork",
-      "Cross-functional Collaboration",
+      "Cross functional Collaboration",
       "Stakeholder Management",
     ],
   },
@@ -46,7 +46,7 @@ const skillCategories = [
   {
     title: "Research",
     icon: <Search className="skill-icon" />,
-    skills: ["Fact-checking", "Source Verification", "Market Analysis"],
+    skills: ["Fact checking", "Source Verification", "Market Analysis"],
   },
   {
     title: "Strategic Thinking",

@@ -4,12 +4,12 @@ import { BookOpen, Search, Share2, Layout, Type, FileText } from "lucide-react";
 const services = [
   {
     title: "Blog Writing",
-    desc: "Informative, well-researched blogs optimized for readability and engagement.",
+    desc: "Informative, well researched blogs optimized for readability and engagement.",
     icon: <BookOpen className="service-icon" />,
   },
   {
     title: "SEO Content Writing",
-    desc: "Keyword-driven content aligned with search intent and brand goals.",
+    desc: "Keyword driven content aligned with search intent and brand goals.",
     icon: <Search className="service-icon" />,
   },
   {
@@ -24,12 +24,12 @@ const services = [
   },
   {
     title: "Social Media Captions",
-    desc: "Concise, platform-appropriate captions that drive interaction.",
+    desc: "Concise, platform appropriate captions that drive interaction.",
     icon: <Type className="service-icon" />,
   },
   {
     title: "Article Writing",
-    desc: "Structured long-form content with references and citations.",
+    desc: "Structured long form content with references and citations.",
     icon: <FileText className="service-icon" />,
   },
 ];

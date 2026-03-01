@@ -11,19 +11,19 @@ type Sample = {
 
 const samples: Sample[] = [
   {
-    title: "Crucial Work Sample-Instagram",
+    title: "Carousel Work Sample-Instagram",
     type: "LinkedIn Post",
     niche: "Social Media",
     description:
-      "Creative content strategy and visual storytelling for high-impact Instagram presence.",
+      "Creative content strategy and visual storytelling for high impact Instagram presence.",
     link: "https://drive.google.com/file/d/131oDru1x24CXg9sZZuAbRJuMzFwBJ4Vf/view?usp=sharing",
   },
   {
-    title: "Test Post Content",
+    title: "Text Post Content",
     type: "LinkedIn Post",
     niche: "General",
     description:
-      "Engagement-focused social media post demonstrating structured writing and clarity.",
+      "Engagement focused social media post demonstrating structured writing and clarity.",
     link: "https://drive.google.com/file/d/1uqJD8JQuJxr1JixgsOJqEET8TtMhg5wV/view?usp=sharing",
   },
   {
@@ -31,7 +31,7 @@ const samples: Sample[] = [
     type: "Blog",
     niche: "SEO",
     description:
-      "In-depth blog post optimized for search engines and reader retention.",
+      "In depth blog post optimized for search engines and reader retention.",
     link: "https://docs.google.com/document/d/122deLmTCijTHJPScC0ibjOLzPeMBGJuvZTTGvzqgt9k/edit?usp=drivesdk",
   },
   {

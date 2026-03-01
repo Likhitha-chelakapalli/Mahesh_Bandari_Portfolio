@@ -16,7 +16,7 @@ export function Hero() {
             Aspiring SEO Content Writer & Journalism Graduate
           </h2>
           <p className="hero-tagline">
-            Crafting clear, research-driven content that connects brands with
+            Crafting clear, research driven content that connects brands with
             audiences.
           </p>
           <div className="hero-cta">
